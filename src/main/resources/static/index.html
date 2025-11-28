@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Store Management System</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; margin: 2rem; }
+      h1 { margin-bottom: 0.25rem; }
+      code { background: #f3f3f3; padding: 0.1rem 0.3rem; border-radius: 4px; }
+      ul { line-height: 1.8; }
+      a { text-decoration: none; color: #0b66c3; }
+      a:hover { text-decoration: underline; }
+    </style>
+  </head>
+  <body>
+    <h1>Store Management System</h1>
+    <p>This is a simple landing page to help you explore the APIs.</p>
+
+    <h2>Products</h2>
+    <ul>
+      <li>List products: <a href="/api/products" target="_self">GET /api/products</a> (includes <code>lastDateOfReceipt</code>)</li>
+      <li>Get product by id: <code>GET /api/products/{id}</code></li>
+      <li>Products are created via <code>POST /api/transactions/inward</code></li>
+      <li>Update product: <code>PUT /api/products/{id}</code> JSON body</li>
+      <li>Delete product: <code>DELETE /api/products/{id}</code></li>
+    </ul>
+
+    <h2>Transactions</h2>
+    <ul>
+      <li>List transactions: <a href="/api/transactions" target="_self">GET /api/transactions</a></li>
+      <li>By product: <code>GET /api/transactions/product/{productId}</code></li>
+      <li>Inward (JSON): <code>POST /api/transactions/inward</code></li>
+      <li>Outward (JSON): <code>POST /api/transactions/outward</code> (supports <code>dateOfReceipt</code>)</li>
+      <li>Damaged (JSON): <code>POST /api/transactions/damaged</code> (supports <code>dateOfReceipt</code>)</li>
+      <li>All inward: <a href="/api/transactions/inward">GET /api/transactions/inward</a></li>
+      <li>All outward: <a href="/api/transactions/outward">GET /api/transactions/outward</a></li>
+      <li>All damaged: <a href="/api/transactions/damaged">GET /api/transactions/damaged</a></li>
+      <li>Filter by dateOfReceipt: <code>?from=2025-10-01T00:00:00Z&to=2025-10-31T23:59:59Z</code></li>
+    </ul>
+
+    <h2>Instore</h2>
+    <ul>
+      <li>Current stock: <a href="/api/instore" target="_self">GET /api/instore</a></li>
+    </ul>
+
+    <p>Actuator health: <a href="/actuator/health" target="_self">/actuator/health</a></p>
+  </body>
+  </html>
+
+
