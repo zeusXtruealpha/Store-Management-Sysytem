@@ -1,0 +1,18 @@
+0 verbose cli /Users/swethaponnaganti/.nvm/versions/node/v18.20.7/bin/node /opt/homebrew/bin/npm
+1 info using npm@10.9.2
+2 info using node@v18.20.7
+3 silly config load:file:/opt/homebrew/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/swethaponnaganti/.npmrc
+5 silly config load:file:/opt/homebrew/etc/npmrc
+6 verbose title npm create vite@latest frontend --template react
+7 verbose argv "create" "vite@latest" "frontend" "--" "--template" "react"
+8 verbose logfile logs-max:10 dir:/Users/swethaponnaganti/Downloads/Stores/.npm-cache/_logs/2025-11-28T10_40_53_442Z-
+9 verbose logfile /Users/swethaponnaganti/Downloads/Stores/.npm-cache/_logs/2025-11-28T10_40_53_442Z-debug-0.log
+10 silly logfile done cleaning log files
+11 verbose cwd /Users/swethaponnaganti/Downloads/Stores
+12 verbose os Darwin 25.1.0
+13 verbose node v18.20.7
+14 verbose npm  v10.9.2
+15 verbose exit 1
+16 verbose code 1
+17 error A complete log of this run can be found in: /Users/swethaponnaganti/Downloads/Stores/.npm-cache/_logs/2025-11-28T10_40_53_442Z-debug-0.log
